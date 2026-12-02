@@ -18,4 +18,4 @@ class Solution {
         // Entire first string was a common prefix
         return current;
     }
-}
+} 
